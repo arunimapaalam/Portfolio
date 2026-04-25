@@ -1,0 +1,29 @@
+ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+}
+ul li{
+    margin: 10px;
+    color: white;
+}
+ul li{
+    margin: 10px;
+    color: white;
+}
+ul a{
+    text-decoration:none ;
+}
+li:hover{
+    color:darkolivegreen;
+}
+div .skills{
+    background-color: lightgray;
+    margin: 15px;
+    padding: 10px;
+    border-radius: 25px;
+}
+#projects:hover{
+    background-color: darkgrey;
+}
